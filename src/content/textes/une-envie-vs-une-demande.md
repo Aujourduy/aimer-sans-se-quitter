@@ -1,5 +1,5 @@
 ---
-verifieParDuy: false
+verifieParDuy: true
 livreFableDanPhu: false
 livreAnalyseConte: false
 livreMetaphore: false
@@ -11,7 +11,7 @@ corpusNum: 246
 excerpt: "Une demande part d’un manque ; une envie part du neutre vers le positif."
 category: "lien-relation"
 order: 40
-draft: true
+draft: false
 draftReason: "thème sexuel à recadrer vers le relationnel"
 parcours: true
 statutParcours: "MARQUEUR"
@@ -25,7 +25,7 @@ Parce que la première chose dont je me suis rendu compte quand j’ai voulu par
 
 Ma grande peur c’était de blesser ma partenaire, surtout quand nous étions en train de faire l’amour. Je voulais la préserver, éviter de créer un malaise. Alors j’ai essayé plusieurs stratégies. Pour aborder le sujet, je commençais par dire “C’était vraiment bien” et je m’arrêtais avant de continuer avec le “mais j’aurais voulu …” parce que je comprenais que ce n’était pas une bonne introduction et ça allait casser un truc. Des fois je tournais autour du pot sans oser expliciter les choses.
 
-Il y avait ce fantasme en toile de fond que les partenaires devaient bien s’accorder, qu’on n’a pas besoin d’expliquer les choses. Tout doit se passer naturellement. L’autre devait deviner nos envies sans qu’on les lui dise. Ce sont des croyances de type “Si elle … vraiment … alors elle devrait savoir que …” ou “S’il … alors je n’ai pas besoin de …” et réciproquement. Heureusement les 20 ans de développement personnel et formation en communication ont quand même réussi à donner les outils pour y réussir. Voici donc mon secret pour mieux communiquer sur la sexualité avec ma partenaire.
+Il y avait ce fantasme en toile de fond que les partenaires devaient bien s’accorder, qu’on n’a pas besoin d’expliquer les choses. Tout doit se passer naturellement. L’autre devrait deviner nos envies sans qu’on les lui dise. Ce sont des croyances de type “Si elle … vraiment … alors elle devrait savoir que …” ou “S’il … alors je n’ai pas besoin de …” et réciproquement. Heureusement les 20 ans de développement personnel et formation en communication ont quand même réussi à donner les outils pour y réussir. Voici donc mon secret pour mieux communiquer sur la sexualité avec ma partenaire.
 
 Le point le plus important c’est de faire la différence entre une envie et une demande. Par exemple, "caresser le nez” peut être une demande ou une envie. La demande c’est “Caresse-moi le nez s’il te plaît”. L’envie c’est “Pour information, j’ai envie que tu me caresses le nez”. Mais comme le langage est fait aussi pour déguiser la pensée, il peut être diplomatique de déguiser une demande, qui pourrait sembler autoritaire, en l’expression d’une envie, qui paraîtrait plus sympathique. L’inconvénient de ces habitudes de langage, c’est qu’on ne sait plus quoi est quoi. Une vraie envie peut alors être interprétée comme une demande. C’est là qu’intervient la métacommunication. Nous allons communiquer sur la communication avec une phrase du type : “Je te dis que c’est une envie et c’est vraiment une envie et pas une demande déguisée.”
 
@@ -41,4 +41,4 @@ Avec cette approche, c’est beaucoup plus facile d’exprimer mon ressenti et d
 
 L’essentiel est de porter l’énergie et l’attention sur la qualité de la communication, comment je veux être dans l’échange avec toi, et non l’objet de la communication, mon envie.
 
-Tout ceci a vraiment facilité la communication entre ma partenaire et moi. Ça reste encore parfois difficile parce que la peur peut se réveiller, un réflexe, une vieille habitude mais la première appréhension passée, une fois lancée dans l’échange j’apprécie beaucoup le fait que ça approfondit notre relation. C’est comme se baigner dans l’eau fraîche, je compte un, deux, trois et je plonge malgré la peur parce que je sais que ça va bien se passer par la suite. Ça fait tellement de bien après. Aussi bien pour la baignade que la communication.
+Tout ceci a vraiment facilité la communication entre ma partenaire et moi. Ça reste encore parfois difficile parce que la peur peut se réveiller, un réflexe, une vieille habitude mais la première d'appréhender passée, une fois lancée dans l’échange j’apprécie beaucoup le fait que ça approfondit notre relation. C’est comme se baigner dans l’eau fraîche, je compte un, deux, trois et je plonge malgré la peur parce que je sais que ça va bien se passer par la suite. Ça fait tellement de bien après. Aussi bien pour la baignade que la communication.

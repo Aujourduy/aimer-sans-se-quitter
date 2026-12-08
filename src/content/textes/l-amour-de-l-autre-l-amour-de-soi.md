@@ -1,5 +1,5 @@
 ---
-verifieParDuy: false
+verifieParDuy: true
 livreFableDanPhu: false
 livreAnalyseConte: false
 livreMetaphore: false
@@ -17,6 +17,7 @@ parcoursBloc: 2
 parcoursSegment: "colonne"
 ---
 
+
 ou
 LE PLUS UTILE ENTRE LA LUNE ET LE SOLEIL
 
@@ -32,9 +33,9 @@ C’est faux aussi, puisque la lumière du jour est apportée par le soleil. En 
 
 Sans compter que la lumière de la lune est le reflet du soleil. Donc pas de soleil, pas de lune qui brille.
 
-Quel rapport avec l’amour et la sexualité.
+Quel rapport avec les relations amoureuses ?
 
-Eh bien, quand je propose un projet de site de rencontre, je reçois énormément de demandes. Comme ces gens, longtemps je voulais trouver la lumière de la lune pour illuminer ma vie. La lune c’est la relation fantasmée. C’est l’espoir d’une source de joie venant de l’extérieur.
+Eh bien, quand j'ai proposé un projet de site de rencontre, j'ai reçu énormément de demandes. Comme ces gens, longtemps je voulais trouver la lumière de la lune pour illuminer ma vie. La lune c’est la relation fantasmée. C’est l’espoir d’une source de joie venant de l’extérieur.
 
 Le soleil, c’est ma propre joie intérieure. C’est une vie remplie de beautés, de paix, d’épanouissements et de satisfactions. Et quand j’ai trouvé mon soleil, alors sa lumière se réfléchira sur la lune en une relation harmonieuse et épanouissante.
 

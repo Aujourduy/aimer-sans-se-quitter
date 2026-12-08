@@ -1,5 +1,5 @@
 ---
-verifieParDuy: false
+verifieParDuy: true
 livreFableDanPhu: false
 livreAnalyseConte: false
 livreMetaphore: false
@@ -31,7 +31,7 @@ Par contre, quand on est serein, ouvert à toutes les éventualités, si on n’
 
 Dans la relation amoureuse, plus j’ai une attente forte, un besoin fort, des peurs fortes de ne pas être aimé, compris ou accepté, et plus il y aura de la tension dans ma communication. Plus le risque que les émotions me submergent est grand.
 
-Le conseil que je donne à mes clients pour bien communiquer est d’abord de se préparer et d’anticiper le fait que la communication ne donne pas les résultats escomptés. Se préparer à ne pas être compris, accepté ou aimé par son interlocuteur. Ensuite, oui, chercher des techniques de communication adaptées.
+Le conseil que je donne à mes clients pour bien communiquer est d’abord de se préparer et d’anticiper le fait que la communication ne donnerait pas les résultats escomptés. Se préparer à ne pas être compris, accepté ou aimé par son interlocuteur comme on le voudrait. Ensuite, oui, chercher des techniques de communication adaptées.
 
 À ce moment-là, on est prêt pour une bonne communication. Parce que même si on n’est pas compris au début, on peut rester serein et chercher d’autres formulations, d’autres façons de s’exprimer et d’expliquer les choses jusqu’à arriver à un résultat satisfaisant ou abandonner pour revenir peut-être à un autre moment. Mais pour cela, il faut être serein et lâcher prise sur ses attentes.
 

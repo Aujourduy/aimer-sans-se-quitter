@@ -13,11 +13,12 @@ category: "lien-relation"
 order: 46
 draft: true
 draftReason: "titre à valider"
-parcours: true
+parcours: false
 statutParcours: "MARQUEUR"
 parcoursBloc: 3
 parcoursSegment: "colonne"
 ---
+
 
 Évidemment la plupart des hommes ne sont pas fuyants, et la majorité des femmes ne sont pas paranoïaques. Je décris ici quelques personnes que je connais dont ces comportements arrivent de temps en temps.
 
@@ -31,7 +32,7 @@ La tendance : interpréter ce que dit, fait, ne dit pas ou ne fait pas son part
 
 La réponse à cette peur : communiquer, chercher à comprendre, poser des questions, donner des conseils.
 
-Une piste à explorer pour cette femme : arrêter de se centrer sur elle et s’intéresser à son partenaire. En étant curieuse à l’intérieur mais pas forcément sur l’extérieur. Quand une entomologiste étudie les fourmis, elle ne pose pas des tas de questions. Elle ne va pas interagir avec les fourmis en faisant sans arrêt des expériences comme mettre un sucre, boucher la fourmilière ou je ne sais pas quoi encore. Elle reste tranquille, elle les observe de loin avec les yeux mais de près avec son cœur. Quand elle pense les avoir assez bien comprises, de temps en temps, elle tente une petite expérience pour vérifier son hypothèse.
+Une piste à explorer pour cette femme : arrêter de se centrer sur elle et s’intéresser à son partenaire. En étant curieuse à l’intérieur mais pas forcément sur l’extérieur. Quand une entomologiste étudie les fourmis, elle ne pose pas des tas de questions. Elle ne va pas interagir avec les fourmis en faisant sans arrêt des expériences comme mettre un sucre, boucher la fourmilière ou je ne sais pas quoi encore. Elle reste tranquille, elle les observe de loin avec les yeux et de près avec son cœur. Quand elle pense les avoir assez bien comprises, de temps en temps, elle tente une petite expérience pour vérifier son hypothèse.
 
 La pensée plus ou moins inconsciente qui l’angoisse c’est : “Je ne peux pas être aimé“
 
